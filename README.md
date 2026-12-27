@@ -8,6 +8,14 @@ Curso Engenharia de Software e sigo aprofundando meus conhecimentos em programaÃ
 
 [Meu LinkedIn](https://www.linkedin.com/in/gustavo-c%C3%A2ndido-780966343/)
 
+**Tecnologias presentes nos projetos**
+
+![SQL e PostgreSQL](https://img.shields.io/badge/SQL%20%2F%20PostgreSQL-18384B?style=flat&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-18384B?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-18384B?style=flat&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-18384B?style=flat&logo=nodedotjs&logoColor=white)
+![Python â€” em estudo](https://img.shields.io/badge/Python%20%28em%20estudo%29-18384B?style=flat&logo=python&logoColor=white)
+
 ## Projetos e estudos de caso
 
 | Projeto | O que resolve | Tecnologias |
