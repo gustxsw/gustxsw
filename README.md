@@ -24,7 +24,7 @@ Clique nos cards para conhecer cada projeto, minha atuação e as tecnologias ut
 
 [![Zaaap — emissão de NF-e pelo WhatsApp e painel](assets/zaaap.png)](cases/zaaap.md)
 
-[**Zaaap**](cases/zaaap.md) · Atuo na evolução do produto, que inclui validação de informações, integração com a SEFAZ e acompanhamento do retorno das emissões.
+[**Zaaap**](cases/zaaap.md) · Desenvolvi integralmente o Zaaap, produto da Alldev em produção, com emissão de NF-e por painel e WhatsApp, validação de informações e integração com a SEFAZ.
 
 [![Dermaxx — SaaS para clínicas dermatológicas](assets/dermaxx.png)](cases/dermaxx.md)
 
