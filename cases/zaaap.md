@@ -4,11 +4,11 @@
 
 **Emissão de NF-e por painel e WhatsApp**
 
-O Zaaap busca tornar a emissão fiscal mais acessível: a operação pode começar tanto em um painel web quanto em uma conversa pelo WhatsApp.
+O Zaaap é um produto da Alldev que busca tornar a emissão fiscal mais acessível: a operação pode começar tanto em um painel web quanto em uma conversa pelo WhatsApp.
 
 ## Minha atuação
 
-Atuo na evolução do produto em produção, conectando a experiência em suporte a ERP e documentos fiscais eletrônicos às necessidades da operação.
+Fui responsável por todo o desenvolvimento do Zaaap, hoje em produção. Apliquei minha experiência em suporte a ERP e documentos fiscais eletrônicos às necessidades da operação.
 
 - Emissão de NF-e por painel e WhatsApp.
 - Validação de informações e integração com a SEFAZ.
@@ -36,4 +36,4 @@ React · TypeScript · Node.js · Python · XML · PostgreSQL
 
 O ponto central é conectar a experiência do usuário ao processo fiscal, sem perder de vista a validação, o estado de uma operação e a investigação de inconsistências. É uma aplicação direta do conhecimento adquirido no suporte a sistemas de gestão.
 
-O código comercial permanece privado. Não são publicados XMLs reais, chaves de acesso, certificados, dados de empresas ou informações de clientes. A descrição não constitui garantia de conformidade fiscal nem atribuição de autoria exclusiva.
+O código comercial permanece privado. Não são publicados XMLs reais, chaves de acesso, certificados, dados de empresas ou informações de clientes. A descrição não constitui garantia de conformidade fiscal.
